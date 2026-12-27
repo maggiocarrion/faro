@@ -1,12 +1,12 @@
 {
-  "version": "0.28.0",
-  "archivo": "faro-0.28.0.parche",
-  "sha256": "7813596e9f670f8dec9c59391cb05f508c99959f8bd3666e0207ff3ad0450b52",
-  "bytes": 286104,
+  "version": "0.29.0",
+  "archivo": "faro-0.29.0.parche",
+  "sha256": "632c4d91d361006ab7736d420ae3c9be481799fb161baa5fe21438e5552568d2",
+  "bytes": 295522,
   "notas": [
-    "En Shorts: mira cuánto viven tus Shorts, con tus vistas de cada día",
-    "Faro te dice cuáles de tus mejores Shorts vale la pena contar de otra forma",
-    "El resumen para Claude ahora incluye esos datos"
+    "En Mi nicho: si tus Shorts afectan tus videos largos y un plan para ganar más vistas en ellos",
+    "En Creadores: tu fórmula para acercarte a tus favoritos, con ritmo, duración, día, hora y títulos",
+    "Puedes llevar ese ritmo a tu cronograma con un botón"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
