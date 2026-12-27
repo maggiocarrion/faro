@@ -1,12 +1,12 @@
 {
-  "version": "0.27.0",
-  "archivo": "faro-0.27.0.parche",
-  "sha256": "2244213916377673a8e49938cb7c6ca46697cac3a986aaf5fbdf0e75f3200a9c",
-  "bytes": 282953,
+  "version": "0.28.0",
+  "archivo": "faro-0.28.0.parche",
+  "sha256": "7813596e9f670f8dec9c59391cb05f508c99959f8bd3666e0207ff3ad0450b52",
+  "bytes": 286104,
   "notas": [
-    "Los comentarios que ya respondiste en YouTube salen de los pendientes",
-    "Nuevo tablero con ideas para tus próximos videos, sacadas de lo que te piden",
-    "Faro reconoce mejor cuando alguien te pide ayuda o tu configuración"
+    "En Shorts: mira cuánto viven tus Shorts, con tus vistas de cada día",
+    "Faro te dice cuáles de tus mejores Shorts vale la pena contar de otra forma",
+    "El resumen para Claude ahora incluye esos datos"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
