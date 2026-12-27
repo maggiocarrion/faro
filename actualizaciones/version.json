@@ -1,12 +1,12 @@
 {
-  "version": "0.29.0",
-  "archivo": "faro-0.29.0.parche",
-  "sha256": "632c4d91d361006ab7736d420ae3c9be481799fb161baa5fe21438e5552568d2",
-  "bytes": 295522,
+  "version": "0.30.0",
+  "archivo": "faro-0.30.0.parche",
+  "sha256": "9131d3b74b2b62c998fe156e4af0fa667c933006f8c469683a57332d549e45cb",
+  "bytes": 302180,
   "notas": [
-    "En Mi nicho: si tus Shorts afectan tus videos largos y un plan para ganar más vistas en ellos",
-    "En Creadores: tu fórmula para acercarte a tus favoritos, con ritmo, duración, día, hora y títulos",
-    "Puedes llevar ese ritmo a tu cronograma con un botón"
+    "En Mi nicho: elige a qué nicho quieres llegar y mira si evolucionas o retrocedes",
+    "Te dice qué te acerca, qué te aleja y 3 pasos para avanzar",
+    "Nuevo tema: Videografía"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
