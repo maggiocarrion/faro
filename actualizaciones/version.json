@@ -1,11 +1,12 @@
 {
-  "version": "0.26.0",
-  "archivo": "faro-0.26.0.parche",
-  "sha256": "5e4954acaea8e4d6726a46ef0d8f6df7d075eac852c34bab1c1ed647ec1769d6",
-  "bytes": 278534,
+  "version": "0.27.0",
+  "archivo": "faro-0.27.0.parche",
+  "sha256": "2244213916377673a8e49938cb7c6ca46697cac3a986aaf5fbdf0e75f3200a9c",
+  "bytes": 282953,
   "notas": [
-    "Botón «Copiar resumen para Claude» en Pregúntale: pégalo en tu chat y sabrás qué va bien, qué va mal y qué hacer primero",
-    "No tiene costo aparte y no incluye tus claves"
+    "Los comentarios que ya respondiste en YouTube salen de los pendientes",
+    "Nuevo tablero con ideas para tus próximos videos, sacadas de lo que te piden",
+    "Faro reconoce mejor cuando alguien te pide ayuda o tu configuración"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
