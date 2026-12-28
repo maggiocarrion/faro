@@ -1,12 +1,14 @@
 {
-  "version": "0.31.0",
-  "archivo": "faro-0.31.0.parche",
-  "sha256": "ff3a37f0091b56b25586e95637b06971a7a54d44ced40a59f6b06ab292c1dc16",
-  "bytes": 309716,
+  "version": "1.0.0",
+  "archivo": "faro-1.0.0.parche",
+  "sha256": "0b3aaca064bf0748c7e671af52fe78648b324ea954a91209400c4ab8be700361",
+  "bytes": 356278,
   "notas": [
-    "En Mi nicho: tu árbol de nichos, donde cada tema sube de nivel con tus videos",
-    "Mira qué nichos tienes más cerca, a cuáles te acercas y de cuáles te alejas",
-    "Toca un nicho para ver el camino y una idea para desbloquearlo"
+    "Nuevo lado Twitch: cambia entre YouTube y Twitch al elegir perfil",
+    "Cazaclips: convierte tus clips en Shorts con tu cámara arriba y el juego abajo",
+    "En vivo: marca momentos con Ctrl+Alt+M y mira a quién hacerle raid",
+    "Radar de categorías, camino a Afiliado, horarios y repaso antes del directo",
+    "Tus seguidores por directo y la fórmula de otros creadores"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
