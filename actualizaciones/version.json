@@ -1,13 +1,13 @@
 {
-  "version": "1.7.0",
-  "archivo": "faro-1.7.0.parche",
-  "sha256": "aab8af19542d9ed7917b2b905652e22d8cd49d5ab5f5e1c43b02e04f2336d200",
-  "bytes": 413491,
+  "version": "1.8.0",
+  "archivo": "faro-1.8.0.parche",
+  "sha256": "89c62ab28b36a67a55ba3191d86a307b1f8000674ec30b13e585a625f4a347a2",
+  "bytes": 416029,
   "notas": [
-    "Toca un tema y mira qué videos contó, por qué palabra, y corrígelo ahí mismo",
-    "En canales de juegos, palabras como «dinero» o «carro» ya no mandan a otro tema",
-    "Los videos sin tema aparecen juntos para decir de qué son",
-    "En Twitch también ves y corriges qué directos cuentan en cada nicho"
+    "Los niveles ahora piden suscriptores, o seguidores en Twitch",
+    "Cada tema cuenta los suscriptores que llegaron por sus videos",
+    "Tu canal ya no llega a un nivel alto sin gente que lo siga",
+    "Verás cuántos te faltan y cómo lograrlo"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
