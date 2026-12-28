@@ -1,13 +1,11 @@
 {
-  "version": "1.4.0",
-  "archivo": "faro-1.4.0.parche",
-  "sha256": "a1300658ba0755ae87169692dc20e77721cafcfb2ccfcc02b4a7c1f626f83a09",
-  "bytes": 390712,
+  "version": "1.4.1",
+  "archivo": "faro-1.4.1.parche",
+  "sha256": "57990b463bd98b722731826a2a834190ff5136e9e70f0a986cf19fd6d134cae5",
+  "bytes": 390578,
   "notas": [
-    "Después de Maestro sigues subiendo: estrellas sin tope",
-    "Tu constancia: mira si cada nicho está en forma, enfriándose o dormido",
-    "Racha semanal con un descanso permitido y un pequeño extra de XP",
-    "Nunca pierdes XP ni niveles por descansar"
+    "Etapas de creador en lugar de rangos: de Nuevo a Ícono",
+    "Insignias redondas con el ícono de cada habilidad"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
