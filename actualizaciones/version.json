@@ -1,14 +1,12 @@
 {
-  "version": "1.3.0",
-  "archivo": "faro-1.3.0.parche",
-  "sha256": "d313976f998b050a69c8e3250c6ed0d4b1413c0e5af2a06f417e6dfa0b7cf63c",
-  "bytes": 386269,
+  "version": "1.3.1",
+  "archivo": "faro-1.3.1.parche",
+  "sha256": "9a49bce8e0f0a0d8f3328cb8c5b815749f7f2e8402b19d96977be6108da4588d",
+  "bytes": 387516,
   "notas": [
-    "Niveles con XP en YouTube y Twitch: cada video o directo llena la barra de su tema",
-    "Cada nivel desbloquea algo: ideas, títulos, una serie, un reto y la medalla de maestro",
-    "Mira de dónde salió cada punto",
-    "Nivel de canal, y ropa para Farito",
-    "Corregida la dirección que pide Twitch al conectar (https)"
+    "Rangos con insignias: de Recluta a Leyenda, con otro estilo",
+    "Se retiró la ropa de Farito",
+    "Tu evolución ahora muestra cuánto te suma tu próximo video"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
