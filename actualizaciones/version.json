@@ -1,14 +1,14 @@
 {
-  "version": "1.2.0",
-  "archivo": "faro-1.2.0.parche",
-  "sha256": "224909d4c50bbd056051f48cf332bf3e2e0723281a4ac56e8acce6a49726cb12",
-  "bytes": 378900,
+  "version": "1.3.0",
+  "archivo": "faro-1.3.0.parche",
+  "sha256": "d313976f998b050a69c8e3250c6ed0d4b1413c0e5af2a06f417e6dfa0b7cf63c",
+  "bytes": 386269,
   "notas": [
-    "Twitch con varios nichos: un solo directo puede subir varias habilidades",
-    "Cada habilidad muestra sus horas y directos, de Novato a Maestro, y celebra al subir",
-    "Qué tipo de canal eres y cuánto pesa cada nicho",
-    "Combina nichos y mira cuánta gente se queda cuando cambias de categoría",
-    "Mi horario dice qué nicho toca cada día"
+    "Niveles con XP en YouTube y Twitch: cada video o directo llena la barra de su tema",
+    "Cada nivel desbloquea algo: ideas, títulos, una serie, un reto y la medalla de maestro",
+    "Mira de dónde salió cada punto",
+    "Nivel de canal, y ropa para Farito",
+    "Corregida la dirección que pide Twitch al conectar (https)"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
