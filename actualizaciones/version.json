@@ -1,11 +1,14 @@
 {
-  "version": "1.4.1",
-  "archivo": "faro-1.4.1.parche",
-  "sha256": "57990b463bd98b722731826a2a834190ff5136e9e70f0a986cf19fd6d134cae5",
-  "bytes": 390578,
+  "version": "1.5.0",
+  "archivo": "faro-1.5.0.parche",
+  "sha256": "e5964c319abc93928ee3d9f5220664ffc225d0c36080638d9a86798599456f1b",
+  "bytes": 408678,
   "notas": [
-    "Etapas de creador en lugar de rangos: de Nuevo a Ícono",
-    "Insignias redondas con el ícono de cada habilidad"
+    "Subramas: cada tema se abre en tipos de video, y Videojuegos en sus géneros",
+    "Tu ruta: qué subir primero, según lo que buscas y lo que ya publicaste",
+    "El árbol muestra primero lo tuyo; puedes ver todos los temas cuando quieras",
+    "En Twitch, cada nicho se abre en los juegos que transmites",
+    "Faro reconoce más juegos por el título"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
