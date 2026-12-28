@@ -1,14 +1,14 @@
 {
-  "version": "1.1.0",
-  "archivo": "faro-1.1.0.parche",
-  "sha256": "870f9b264e41776592d7fe8c263a34b54cf42aad1875c73cb0a7bb099b838875",
-  "bytes": 372641,
+  "version": "1.2.0",
+  "archivo": "faro-1.2.0.parche",
+  "sha256": "224909d4c50bbd056051f48cf332bf3e2e0723281a4ac56e8acce6a49726cb12",
+  "bytes": 378900,
   "notas": [
-    "Twitch ahora se enfoca en ganar seguidores, sin clips",
-    "Árbol de nichos para Twitch: sube de nivel con tus horas en vivo",
-    "Mi horario: Faro mide las mejores horas de tu categoría en los días que puedes",
-    "Etiquetas: las que usan ahora y cuáles te convienen",
-    "Técnicas para ganar seguidores, y Faro mide si te funcionan"
+    "Twitch con varios nichos: un solo directo puede subir varias habilidades",
+    "Cada habilidad muestra sus horas y directos, de Novato a Maestro, y celebra al subir",
+    "Qué tipo de canal eres y cuánto pesa cada nicho",
+    "Combina nichos y mira cuánta gente se queda cuando cambias de categoría",
+    "Mi horario dice qué nicho toca cada día"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
