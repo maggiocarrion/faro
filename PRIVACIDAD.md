@@ -9,7 +9,7 @@ Faro no tiene servidores. NoName Workshop no recibe, no ve, no vende y no compar
 - **YouTube:** datos públicos de los canales que consultas, como videos, vistas y comentarios.
 - **Tu cuenta de Google, si inicias sesión:** la lista de videos de tu canal y sus estadísticas, como vistas y suscriptores ganados o perdidos. El permiso es solo de lectura y sirve para mostrarte esos datos en la app.
 
-- **Tu cuenta de Twitch, si la conectas:** tus directos, clips, total de suscriptores y cuándo llegaron tus seguidores. No guarda quiénes son. El permiso para gestionar clips se usa solo para descargarlos.
+- **Tu cuenta de Twitch, si la conectas:** tus directos, total de suscriptores y cuándo llegaron tus seguidores. No guarda quiénes son. También mide tu categoría: cuánta gente hay por canal y qué etiquetas se usan, sin guardar nombres. Los permisos son solo de lectura.
 
 ## Dónde se guardan
 
