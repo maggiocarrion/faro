@@ -1,13 +1,13 @@
 {
-  "version": "1.6.0",
-  "archivo": "faro-1.6.0.parche",
-  "sha256": "db2fb8b7d8d371f928927265b72aa053dcea50b6183730cbf40afeb9f7030127",
-  "bytes": 410008,
+  "version": "1.7.0",
+  "archivo": "faro-1.7.0.parche",
+  "sha256": "aab8af19542d9ed7917b2b905652e22d8cd49d5ab5f5e1c43b02e04f2336d200",
+  "bytes": 413491,
   "notas": [
-    "La XP ahora junta práctica y vistas: hacer videos ya no basta para llegar arriba",
-    "En Twitch cuentan tus horas en vivo y tu público",
-    "Sin vistas llegas hasta Aprendiz; lo que sobra queda en espera y se suma cuando te vean más",
-    "Cada habilidad muestra cuánto viene de tu práctica y cuánto de tu público"
+    "Toca un tema y mira qué videos contó, por qué palabra, y corrígelo ahí mismo",
+    "En canales de juegos, palabras como «dinero» o «carro» ya no mandan a otro tema",
+    "Los videos sin tema aparecen juntos para decir de qué son",
+    "En Twitch también ves y corriges qué directos cuentan en cada nicho"
   ],
   "minimo": "0.24.0",
   "instalador": "https://github.com/maggiocarrion/faro/releases/latest"
